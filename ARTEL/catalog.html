@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - Artel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Artel</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="catalog.html" class="nav-link active">Каталог</a>
+                <a href="cart.html" class="nav-link">Корзина</a>
+                <a href="index.html#contacts" class="nav-link">Кон��акты</a>
+                <a href="#profile" class="nav-link">Профиль</a>
+            </nav>
+            <div class="header-controls">
+                <button class="lang-toggle" id="langToggle" title="Переключить язык">
+                    <span class="lang-flag">🇷🇺</span>
+                    <span class="lang-text">RU</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle" title="Переключить тему">
+                    <span class="theme-icon">☀️</span>
+                </button>
+                <button class="profile-btn" id="profileBtn">Вход</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="catalog-container">
+        <aside class="catalog-sidebar">
+            <h2 class="sidebar-title">Категории</h2>
+            <div class="category-filters">
+                <button class="category-btn active" data-category="all">Все товары</button>
+                <button class="category-btn" data-category="tv">📺 Телевизоры</button>
+                <button class="category-btn" data-category="refrigerator">❄️ Холодильники</button>
+                <button class="category-btn" data-category="washer">🧺 Стиральные машины</button>
+                <button class="category-btn" data-category="stove">🍳 Плиты</button>
+            </div>
+
+            <h2 class="sidebar-title" style="margin-top: 2rem;">Цена</h2>
+            <div class="price-filter">
+                <div class="price-inputs">
+                    <input type="number" id="minPrice" placeholder="От" class="form-input" value="0" style="min-width: 0;">
+                    <input type="number" id="maxPrice" placeholder="До" class="form-input" value="1000000" style="min-width: 0;">
+                </div>
+                <button class="btn-secondary" id="applyPrice" style="width: 100%;">Применить</button>
+            </div>
+
+            <h2 class="sidebar-title" style="margin-top: 2rem;">Сортировка</h2>
+            <div class="sort-filter">
+                <select id="sortBy" class="form-input">
+                    <option value="popular">По популярности</option>
+                    <option value="price-asc">По цене: дешевле</option>
+                    <option value="price-desc">По цене: дороже</option>
+                    <option value="newest">Новинки</option>
+                </select>
+            </div>
+        </aside>
+
+        <div class="catalog-main">
+            <div class="catalog-header">
+                <h1 class="catalog-title">��аталог товаров</h1>
+                <div class="view-controls">
+                    <span class="products-count" id="productsCount">0 товаров</span>
+                </div>
+            </div>
+
+            <div class="products-grid" id="catalogProducts">
+                <!-- Товары будут загружены JavaScript -->
+            </div>
+
+            <div class="no-products" id="noProducts" style="display: none;">
+                <p>Товары не найдены. Попробуйте изменить фильтры.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4 class="footer-title">О компании</h4>
+                <p class="footer-text">Artel - ведущий интернет-магазин бытовой техники в регионе.</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Контакты</h4>
+                <p class="footer-text">📞 +998 (71) 200-00-00</p>
+                <p class="footer-text">✉️ info@arteltovars.uz</p>
+                <p class="footer-text">🏢 г. Ташкент, ул. Абая 123</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Социальные сети</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2024 Artel. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

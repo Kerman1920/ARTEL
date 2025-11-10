@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина - Artel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Artel</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="catalog.html" class="nav-link">Каталог</a>
+                <a href="cart.html" class="nav-link active">Корзина</a>
+                <a href="index.html#contacts" class="nav-link">Контакты</a>
+                <a href="#profile" class="nav-link">Профиль</a>
+            </nav>
+            <div class="header-controls">
+                <button class="lang-toggle" id="langToggle" title="Переключить язык">
+                    <span class="lang-flag">🇷🇺</span>
+                    <span class="lang-text">RU</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle" title="Переключить тему">
+                    <span class="theme-icon">☀️</span>
+                </button>
+                <button class="profile-btn" id="profileBtn">Вход</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-container">
+        <h1 class="page-title">Корзина покупок</h1>
+
+        <div class="cart-content">
+            <div class="cart-items">
+                <div id="emptyCart" class="empty-cart">
+                    <p class="empty-message">Корзина пуста</p>
+                    <a href="catalog.html" class="btn-primary">Перейти в каталог</a>
+                </div>
+                <div id="cartItemsList" class="cart-items-list" style="display: none;">
+                    <!-- Товары в корзине будут здесь -->
+                </div>
+            </div>
+
+            <aside class="cart-summary">
+                <div class="summary-card" id="summaryCard" style="display: none;">
+                    <h2 class="summary-title">Итого</h2>
+                    
+                    <div class="summary-row">
+                        <span class="summary-label">Товаров:</span>
+                        <span class="summary-value" id="itemsCount">0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span class="summary-label">Подтоговая сумма:</span>
+                        <span class="summary-value" id="subtotal">0 ₸</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span class="summary-label">Доставка:</span>
+                        <span class="summary-value" id="shipping">0 ₸</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="expressShipping" class="form-checkbox">
+                            <span>Экспресс-доставка (+2000 сўм)</span>
+                        </label>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row total">
+                        <span class="summary-label">Итого:</span>
+                        <span class="summary-value" id="total">0 ₸</span>
+                    </div>
+
+                    <form class="checkout-form" id="checkoutForm">
+                        <div class="form-group">
+                            <label class="form-label">Имя</label>
+                            <input type="text" class="form-input" required placeholder="Ваше имя">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-input" required placeholder="Email">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Телефон</label>
+                            <input type="tel" class="form-input" required placeholder="+998 (71) 200-00-00">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Адрес доставки</label>
+                            <textarea class="form-input" required placeholder="Ул. Абая, 123, кв. 45"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary" id="checkoutBtn">
+                            Оформить заказ
+                        </button>
+                    </form>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4 class="footer-title">О компании</h4>
+                <p class="footer-text">Artel - ведущий интернет-магазин бытовой техники в регионе.</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Контакты</h4>
+                <p class="footer-text">📞 +998 (71) 200-00-00</p>
+                <p class="footer-text">✉️ info@arteltovars.uz</p>
+                <p class="footer-text">🏢 г. Ташкент, ул. Абая 123</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Социальные сети</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2024 Artel. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <div class="modal hidden" id="successModal">
+        <div class="modal-content">
+            <div class="modal-success">
+                <p class="success-icon">✓</p>
+                <h2 class="success-title">Заказ успешно создан!</h2>
+                <p class="success-text">Спасибо за вашу покупку. Номер вашего заказа:</p>
+                <p class="order-number" id="orderNumber">ORD-12345</p>
+                <p class="success-text">Вы получите письмо с деталями заказа на указанный email.</p>
+                <a href="index.html" class="btn-primary">Вернуться на главную</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

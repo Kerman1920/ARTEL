@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artel - Интернет-магазин бытовой техники</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Artel</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">Главная</a>
+                <a href="catalog.html" class="nav-link">Каталог</a>
+                <a href="cart.html" class="nav-link">Корзина</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+                <a href="#profile" class="nav-link">Профиль</a>
+            </nav>
+            <div class="header-controls">
+                <button class="lang-toggle" id="langToggle" title="Переключить язык">
+                    <span class="lang-flag">🇷🇺</span>
+                    <span class="lang-text">RU</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle" title="Переключить тему">
+                    <span class="theme-icon">☀️</span>
+                </button>
+                <button class="profile-btn" id="profileBtn">Вход</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Добро пожаловать в Artel</h1>
+                <p class="hero-subtitle">Лучшая бытовая техника по выгодным ценам</p>
+                <a href="catalog.html" class="hero-btn">Перейти в каталог</a>
+            </div>
+            <div class="hero-image">
+                <div class="hero-placeholder">📺</div>
+            </div>
+        </section>
+
+        <section class="featured">
+            <div class="section-header">
+                <h2 class="section-title">Популярные товары</h2>
+                <a href="catalog.html" class="view-all">Смотреть все →</a>
+            </div>
+            <div class="products-grid" id="featuredProducts">
+                <!-- Товары будут заполнены JavaScript -->
+            </div>
+        </section>
+
+        <section class="categories">
+            <h2 class="section-title">Категории</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">📺</div>
+                    <h3 class="category-name">Телевизоры</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">❄️</div>
+                    <h3 class="category-name">Холодильники</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🧺</div>
+                    <h3 class="category-name">Стиральные машины</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🍳</div>
+                    <h3 class="category-name">Плиты</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4 class="footer-title">О компании</h4>
+                <p class="footer-text">Artel - ведущий интернет-магазин бытовой техники в регионе.</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Контакты</h4>
+                <p class="footer-text">📞 +998 (71) 200-00-00</p>
+                <p class="footer-text">✉️ info@arteltovars.uz</p>
+                <p class="footer-text">🏢 г. Ташкент, ул. Абая 123</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Социальные сети</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2024 Artel. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход в Artel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Artel</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="catalog.html" class="nav-link">Каталог</a>
+                <a href="cart.html" class="nav-link">Корзина</a>
+                <a href="index.html#contacts" class="nav-link">Ко��такты</a>
+            </nav>
+            <div class="header-controls">
+                <button class="lang-toggle" id="langToggle" title="Переключить язык">
+                    <span class="lang-flag">🇷🇺</span>
+                    <span class="lang-text">RU</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle" title="Переключить тему">
+                    <span class="theme-icon">☀️</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-card">
+            <h1 class="auth-title">Вход в аккаунт</h1>
+            
+            <form class="auth-form" id="loginForm">
+                <div class="form-group">
+                    <label for="loginInput" class="form-label">Логин</label>
+                    <input 
+                        type="text" 
+                        id="loginInput" 
+                        class="form-input" 
+                        placeholder="Введите логин"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="passwordInput" class="form-label">Пароль</label>
+                    <input 
+                        type="password" 
+                        id="passwordInput" 
+                        class="form-input" 
+                        placeholder="Введите пароль"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="auth-btn">Войти</button>
+            </form>
+
+            <div class="auth-divider">или</div>
+
+            <button class="auth-toggle-btn" id="registerToggle">
+                Зарегистрироваться
+            </button>
+        </div>
+
+        <div class="auth-card hidden" id="registerCard">
+            <h1 class="auth-title">Рег��страция</h1>
+            
+            <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <label for="registerName" class="form-label">Полное имя</label>
+                    <input 
+                        type="text" 
+                        id="registerName" 
+                        class="form-input" 
+                        placeholder="Введите ваше имя"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="registerEmail" class="form-label">Email</label>
+                    <input 
+                        type="email" 
+                        id="registerEmail" 
+                        class="form-input" 
+                        placeholder="Введите email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="registerPassword" class="form-label">Пароль</label>
+                    <input 
+                        type="password" 
+                        id="registerPassword" 
+                        class="form-input" 
+                        placeholder="Придумайте пароль"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="registerPasswordConfirm" class="form-label">Подтверждение пароля</label>
+                    <input 
+                        type="password" 
+                        id="registerPasswordConfirm" 
+                        class="form-input" 
+                        placeholder="Подтвердите пароль"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="auth-btn">Зареги��трироваться</button>
+            </form>
+
+            <div class="auth-divider">или</div>
+
+            <button class="auth-toggle-btn" id="backToLogin">
+                Вернуться к входу
+            </button>
+        </div>
+
+        <div class="demo-hint">
+            <p class="hint-title">Демо-учетные данные:</p>
+            <p class="hint-text">Админ: <strong>admin@artel / admin123</strong></p>
+            <p class="hint-text">Пользователь: <strong>user@artel / user123</strong></p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4 class="footer-title">О компании</h4>
+                <p class="footer-text">Artel - ведущий интернет-магазин бытовой техники в регионе.</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Контакты</h4>
+                <p class="footer-text">📞 +998 (71) 200-00-00</p>
+                <p class="footer-text">✉️ info@arteltovars.uz</p>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Социальные сети</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2024 Artel. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

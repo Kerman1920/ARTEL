@@ -1,0 +1,12 @@
+{
+  "name": "artel-ecommerce",
+  "version": "1.0.0",
+  "description": "Artel - Internet store for household appliances",
+  "type": "module",
+  "scripts": {
+    "dev": "npx http-server -p 3000 -o index.html"
+  },
+  "keywords": ["ecommerce", "store"],
+  "author": "",
+  "license": "ISC"
+}
